@@ -183,6 +183,10 @@ as hostile** — in an object reference, in SQL, in a rendered template, and in 
 
 ## Disclaimer
 
-NovaTrack is an intentionally vulnerable web range I built and run in my own isolated VirtualBox lab.
-Everything here was performed against that lab only. The techniques are for education and authorised
-testing. Flag values are not published.
+NovaTrack is an intentionally vulnerable web range built for my own practice. I had an AI assistant
+generate a confidential, deliberately vulnerable VM to a difficulty I specified, and then attacked it
+myself to exercise my pentesting skills end to end. It runs only in my own isolated VirtualBox lab and
+is not connected to any production or third-party system. Everything here was performed against that
+lab only. The techniques are for education and authorised testing. Flag values are not published.
+
+The lab itself is published so others can practise: **https://github.com/pro4501/novatrack-lab**
