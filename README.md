@@ -10,6 +10,7 @@ all attacked in isolated labs or on platforms that authorise it. Each write-up c
 
 | Target | Platform | Type | Key techniques | Write-up |
 | --- | --- | --- | --- | --- |
+| NovaTrack | Self-built lab | Web range (4/4 flags) | IDOR → UNION SQLi → MD5 crack → SSTI RCE → root via Python path hijack | [novatrack](novatrack/README.md) |
 | HookLink | WebVerse Labs Pro | Web range (7/7 flags) | IDOR → account takeover → mass-assignment privesc → command injection → root RCE | [webverse-hooklink](webverse-hooklink/README.md) |
 | PwnLab: Init | VulnHub | Boot-to-root, full VAPT report | 7 findings (3 Critical): LFI → polyglot upload → RCE via `lang` cookie → credential reuse → SUID PATH hijack + command injection → root | [pwnlab-init](pwnlab-init/README.md) |
 | Tr0ll 1 | VulnHub | Boot-to-root | Anonymous FTP, pcap analysis, Hydra, overlayfs kernel exploit (CVE-2015-1328), writable root cron | [tr0ll-1](tr0ll-1/README.md) |
@@ -18,6 +19,7 @@ all attacked in isolated labs or on platforms that authorise it. Each write-up c
 ## Repository layout
 
 ```
+novatrack/           NovaTrack web range walkthrough (self-built lab)
 webverse-hooklink/   HookLink web range write-up
 pwnlab-init/         PwnLab: Init VAPT report (+ screenshots/, payloads/)
 tr0ll-1/             Tr0ll 1 walkthrough
